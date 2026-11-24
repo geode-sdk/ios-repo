@@ -40,6 +40,22 @@
             "versions": [
                 {
                     "minOSVersion": "14.0",
+                    "version": "1.6.1",
+                    "localizedDescription": "A quick bug fix\r\n- Fixed bug where updating Geode wouldn't update to v6.0.0\r\n\r\nView the [INSTALL.md](https://github.com/geode-sdk/ios-launcher/blob/main/INSTALL.md) guide on installing.\r\n\r\n**Full Changelog**: https://github.com/geode-sdk/ios-launcher/compare/v1.6.0...v1.6.1",
+                    "date": "2026-11-24T20:14:42Z",
+                    "downloadURL": "https://github.com/geode-sdk/ios-launcher/releases/download/v1.6.1/com.geode.launcher_1.6.1.ipa",
+                    "size": 13257515
+                },
+                {
+                    "minOSVersion": "14.0",
+                    "version": "1.6.0",
+                    "localizedDescription": "2.209 support and other fixes!\r\n- 2.209 support!\r\n- Fixed subtitle height for importing cert from SideStore\r\n- Renamed warn JIT setting to be the other way around\r\n\r\n**Full Changelog**: https://github.com/geode-sdk/ios-launcher/compare/v1.5.5...v1.6.0",
+                    "date": "2026-11-24T19:44:58Z",
+                    "downloadURL": "https://github.com/geode-sdk/ios-launcher/releases/download/v1.6.0/com.geode.launcher_1.6.0.ipa",
+                    "size": 13257499
+                },
+                {
+                    "minOSVersion": "14.0",
                     "version": "1.5.5",
                     "localizedDescription": "Massive bug fix update! Including the fix for iOS 27 devices not being able to run Geode!\r\n\r\n- Fixed **iOS 27** compatibility\r\n- Fixed importing mods in JIT-Less not being signed (https://github.com/geode-sdk/ios-launcher/issues/180)\r\n- Fixed iPhone SE devices from not being able to tap the Import Certificate button on the setup\r\n- Fixed restarting not working in LiveContainer JIT-Less\r\n- Changed the \"You need to update the Helper\" message to explain whether the Helper was actually updated or not\r\n- Attempt to fix the \"first time setup\" on Enterprise Mode from reappearing (due to IPA being removed from temporary directory)\r\n- Use new release API endpoint  for downloading Geode (for those who can't access github.com)\r\n- Added safe mode restarting\r\n- Added metadata information in the About section in settings\r\n- Added in settings: Open crashlogs (Opens the crashlogs folder), Download and redownload (Deletes Geode and redownloads it, usually fixing issues if geode is missing in GD)\r\n- Added custom JIT enabler\r\n- Added skipping the intro setup\r\n\r\nView the [INSTALL.md](https://github.com/geode-sdk/ios-launcher/blob/main/INSTALL.md) guide on installing.\r\n\r\n**Full Changelog**: https://github.com/geode-sdk/ios-launcher/compare/v1.5.4...v1.5.5",
                     "date": "2026-09-15T07:26:49Z",
